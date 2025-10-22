@@ -1,12 +1,35 @@
-# Revisão de OO e SQL
+# JDBC PostgreSQL - Projeto de Revisão
 
-## Nesta aula vamos revisar
+Este é um projeto de revisão para o curso da **DevSuperior** que utiliza **Java** e **JDBC** para demonstrar conceitos de acesso a banco de dados relacional.
+
+## Tecnologias Utilizadas
+
+- **Java**
+- **JDBC** (Java Database Connectivity)
+- **PostgreSQL**
+
+## Descrição
+
+O projeto implementa operações de consulta ao banco de dados PostgreSQL utilizando JDBC puro, demonstrando:
+
+- Conexão com banco de dados PostgreSQL
+- Execução de consultas SQL com JOIN entre múltiplas tabelas
+- Mapeamento de ResultSet para objetos Java (Order e Product)
+- Uso de Map para evitar duplicação de objetos
+- Relacionamento muitos-para-muitos entre entidades
+
+## Estrutura do Projeto
+
+- `src/app/` - Classe principal com a lógica de consulta
+- `src/db/` - Classes para gerenciar conexão com o banco de dados
+- `src/entities/` - Entidades do domínio (Order, Product, OrderStatus)
+- `lib/` - Bibliotecas necessárias (driver PostgreSQL e dependências)
+
+## Conceitos Revisados
+
 - Chave primária, chave estrangeira
 - DDL (create table, alter table)
-- SQL
-  - INSERT
-  - SELECT
-  - INNER JOIN
+- SQL (INSERT, SELECT, INNER JOIN)
 - Classes e objetos
 - Encapsulamento, get/set
 - Tipos enumerados
@@ -20,12 +43,6 @@
 - STS (ou outra IDE)
 - Servidor Postgres
 - pgAdmin
-
-[Guia de instalação para Windows](https://github.com/devsuperior/sds1/tree/master/ferramentas/windows)
-
-[Guia de instalação para Linux](https://github.com/devsuperior/sds1/tree/master/ferramentas/linux)
-
-[Guia de instalação para Mac](https://github.com/devsuperior/sds1/tree/master/ferramentas/mac)
 
 
 ## Criação e instanciação da base de dados
